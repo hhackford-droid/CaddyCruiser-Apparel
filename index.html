@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Caddy Cruiser | Golf Apparel</title>
+
+  <style>
+    :root {
+      --bg-color: #f4f6f3;
+      --card-bg: #ffffff;
+      --primary-green: #4f7f63;
+      --text-dark: #1f2a24;
+      --text-muted: #6b7c73;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 1px;
+      color: var(--primary-green);
+    }
+
+    header p {
+      max-width: 600px;
+      margin: 20px auto 0;
+      color: var(--text-muted);
+      font-size: 1.1rem;
+    }
+
+    .products {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 40px;
+    }
+
+    .product-card {
+      background-color: var(--card-bg);
+      border-radius: 18px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 35px rgba(0,0,0,0.08);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    .product-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+
+    .product-card p {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--primary-green);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Caddy Cruiser</h1>
+    <p>
+      Relaxed, premium golf apparel designed for comfort on and off the course.
+      Built for smooth rounds, sunset rides, and effortless style.
+    </p>
+  </header>
+
+  <section class="products">
+
+    <!-- Polo (Top Left) -->
+    <div class="product-card">
+      <img src="ChatGPT Image Jan 7, 2026, 05_54_21 PM.png" alt="Caddy Cruiser Polo">
+      <h3>Polo</h3>
+      <p>$39.99</p>
+    </div>
+
+    <!-- Quarter Zip (Top Right) -->
+    <div class="product-card">
+      <img src="ChatGPT Image Jan 7, 2026, 05_54_21 PM.png" alt="Caddy Cruiser Quarter Zip">
+      <h3>Quarter Zip</h3>
+      <p>$59.99</p>
+    </div>
+
+    <!-- Sweatshirt (Bottom Left) -->
+    <div class="product-card">
+      <img src="ChatGPT Image Jan 7, 2026, 05_54_21 PM.png" alt="Caddy Cruiser Sweatshirt">
+      <h3>Sweatshirt</h3>
+      <p>$64.99</p>
+    </div>
+
+    <!-- Hat (Bottom Right) -->
+    <div class="product-card">
+      <img src="ChatGPT Image Jan 7, 2026, 05_54_21 PM.png" alt="Caddy Cruiser Hat">
+      <h3>Hat</h3>
+      <p>$14.99</p>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 Caddy Cruiser · Built for the long ride
+  </footer>
+
+</body>
+</html>
